@@ -1,0 +1,14 @@
+{
+  "delivery_channel": null,
+  "disposition": "unavailable",
+  "error": "empty message with no tool call and no content",
+  "finish_reason": "error",
+  "latency_s": 36.07,
+  "mode": "tool_call",
+  "model": "dots-studio/dots-3-note-preview:free",
+  "raw_text": null,
+  "request_key": "e3328285131e1eaca1e62920",
+  "status_code": 200,
+  "tokens_in": 1063,
+  "tokens_out": 1786
+}

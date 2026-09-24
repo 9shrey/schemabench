@@ -1,0 +1,14 @@
+{
+  "delivery_channel": "tool_call",
+  "disposition": "ok",
+  "error": null,
+  "finish_reason": "tool_calls",
+  "latency_s": 17.2,
+  "mode": "tool_call",
+  "model": "liquid/lfm-2.5-2.6b:free",
+  "raw_text": "{\n  \"identity\": {\n    \"incident_id\": \"INC-4471\",\n    \"responder\": \"Priya Raman\",\n    \"postmortem_url\": null\n  },\n  \"timeline\": {\n    \"detected_at\": \"2026-03-04T02:17:00Z\",\n    \"customer_impact_minutes\": 43,\n    \"revenue_loss_usd\": 0\n  },\n  \"classification\": {\n    \"severity\": \"SEV2\",\n    \"root_cause_category\": \"config_change\",\n    \"affected_services\": [\n      \"checkout-api\",\n      \"payments-worker\"\n    ]\n  }\n}",
+  "request_key": "61bf4991fcea25f3e7209b8a",
+  "status_code": 200,
+  "tokens_in": 1360,
+  "tokens_out": 1031
+}

@@ -1,0 +1,14 @@
+{
+  "delivery_channel": null,
+  "disposition": "unavailable",
+  "error": "{\"error\":{\"message\":\"thinkingmachines/inkling:free is only available on agentic harnesses. Try plugging it into a coding agent or productivity app listed on https://openrouter.ai/apps\",\"code\":403,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Gate Free Endpoints by Agentic Harness\"}}}",
+  "finish_reason": null,
+  "latency_s": 0.12,
+  "mode": "strict",
+  "model": "thinkingmachines/inkling:free",
+  "raw_text": null,
+  "request_key": "66c12895dd6c713d0aa53f14",
+  "status_code": 403,
+  "tokens_in": null,
+  "tokens_out": null
+}

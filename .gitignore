@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Raw API responses under data/cache/ are committed ON PURPOSE — they are the study's
+# primary data and what lets someone reproduce the analysis without an API key.
+# Everything below is machine-local or synthetic and must stay out.
+data/ledger.jsonl
+data/mock_cache/
+data/results/mock_rows.jsonl
+agent-jev/

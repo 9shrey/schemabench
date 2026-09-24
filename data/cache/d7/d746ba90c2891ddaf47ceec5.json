@@ -1,0 +1,14 @@
+{
+  "delivery_channel": "content",
+  "disposition": "ok",
+  "error": null,
+  "finish_reason": "stop",
+  "latency_s": 21.39,
+  "mode": "strict",
+  "model": "nex-agi/nex-n2.5-pro:free",
+  "raw_text": "{\n  \"affected_services\": [\n    \"checkout-api\",\n    \"payments-worker\"\n  ],\n  \"customer_impact_minutes\": 43,\n  \"detected_at\": \"2026-03-04T02:17:00Z\",\n  \"incident_id\": \"INC-4471\",\n  \"postmortem_url\": null,\n  \"responder\": \"Priya Raman\",\n  \"revenue_loss_usd\": 0,\n  \"root_cause_category\": \"config_change\",\n  \"severity\": \"SEV2\"\n}",
+  "request_key": "d746ba90c2891ddaf47ceec5",
+  "status_code": 200,
+  "tokens_in": 724,
+  "tokens_out": 907
+}

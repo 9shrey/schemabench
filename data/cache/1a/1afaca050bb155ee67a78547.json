@@ -1,0 +1,14 @@
+{
+  "delivery_channel": "content",
+  "disposition": "ok",
+  "error": null,
+  "finish_reason": "stop",
+  "latency_s": 17.59,
+  "mode": "strict",
+  "model": "dots-studio/dots-3-note-preview:free",
+  "raw_text": "{\n  \"affected_services\": [\n    \"checkout-api\",\n    \"payments-worker\"\n  ],\n  \"customer_impact_minutes\": 43,\n  \"detected_at\": \"2026-03-04T02:17:00Z\",\n  \"incident_id\": \"INC-4471\",\n  \"postmortem_url\": null,\n  \"responder\": \"Priya Raman\",\n  \"revenue_loss_usd\": 0,\n  \"root_cause_category\": \"config_change\",\n  \"severity\": \"SEV2\"\n}",
+  "request_key": "1afaca050bb155ee67a78547",
+  "status_code": 200,
+  "tokens_in": 643,
+  "tokens_out": 1693
+}

@@ -1,0 +1,14 @@
+{
+  "delivery_channel": "tool_call",
+  "disposition": "ok",
+  "error": null,
+  "finish_reason": "tool_calls",
+  "latency_s": 3.54,
+  "mode": "tool_call",
+  "model": "liquid/lfm-2.5-2.6b:free",
+  "raw_text": "{\"po_number\":\"PO-2291-B\",\"vendor_name\":\"Kestrel Components Ltd.\",\"issued_at\":\"2026-01-19T09:00:00Z\",\"currency\":\"EUR\",\"payment_terms\":\"net_45\",\"total_amount\":18450.00,\"line_items\":[{\"sku\":\"KC-1180\",\"quantity\":120,\"unit_price\":85.00},{\"sku\":\"KC-2240\",\"quantity\":45,\"unit_price\":150.00},{\"sku\":\"KC-0090\",\"quantity\":30,\"unit_price\":50.00}],\"delivery_address\":null,\"buyer_contact_email\":\"\"}",
+  "request_key": "da6e972421bd580b16e5c95a",
+  "status_code": 200,
+  "tokens_in": 1089,
+  "tokens_out": 687
+}

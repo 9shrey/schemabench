@@ -1,0 +1,904 @@
+{
+  "mode_support": {
+    "dots-studio/dots-3-note-preview:free": {
+      "prompt_only": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "n/a \u2014 no mechanism to honour"
+      },
+      "strict": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      },
+      "tool_call": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "inconclusive"
+      }
+    },
+    "google/gemma-4-26b-a4b-it:free": {
+      "prompt_only": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "n/a \u2014 no mechanism to honour"
+      },
+      "strict": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "inconclusive"
+      },
+      "tool_call": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "inconclusive"
+      }
+    },
+    "google/gemma-4-31b-it:free": {
+      "prompt_only": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "n/a \u2014 no mechanism to honour"
+      },
+      "strict": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "inconclusive"
+      },
+      "tool_call": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "inconclusive"
+      }
+    },
+    "liquid/lfm-2.5-2.6b:free": {
+      "prompt_only": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "n/a \u2014 no mechanism to honour"
+      },
+      "strict": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      },
+      "tool_call": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      }
+    },
+    "nex-agi/nex-n2.5-pro:free": {
+      "prompt_only": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "n/a \u2014 no mechanism to honour"
+      },
+      "strict": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      },
+      "tool_call": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      }
+    },
+    "nvidia/nemotron-3-super-120b-a12b:free": {
+      "prompt_only": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "n/a \u2014 no mechanism to honour"
+      },
+      "strict": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      },
+      "tool_call": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      }
+    },
+    "nvidia/nemotron-3.5-lightning:free": {
+      "prompt_only": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "n/a \u2014 no mechanism to honour"
+      },
+      "strict": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      },
+      "tool_call": {
+        "accepted_then_ignored": 0,
+        "honored": 1,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "supported"
+      }
+    },
+    "thinkingmachines/inkling:free": {
+      "prompt_only": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "n/a \u2014 no mechanism to honour"
+      },
+      "strict": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "inconclusive"
+      },
+      "tool_call": {
+        "accepted_then_ignored": 0,
+        "honored": 0,
+        "n": 1,
+        "rejected_outright": 0,
+        "verdict": "inconclusive"
+      }
+    }
+  },
+  "rows": [
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "666ea20a554e8ef0246c4e64",
+      "latency_s": 2.28,
+      "mode": "prompt_only",
+      "mode_honored": null,
+      "model": "google/gemma-4-31b-it:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "9b19ae19b2335792a70b2f3d",
+      "latency_s": 0.57,
+      "mode": "tool_call",
+      "mode_honored": null,
+      "model": "google/gemma-4-31b-it:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "6345374ef34f1384d4b17e6f",
+      "latency_s": 0.68,
+      "mode": "strict",
+      "mode_honored": null,
+      "model": "google/gemma-4-31b-it:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "b122641a5db2d6764a1ffd4c",
+      "latency_s": 0.62,
+      "mode": "prompt_only",
+      "mode_honored": null,
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "b869922597cea3be65da5a39",
+      "latency_s": 0.63,
+      "mode": "tool_call",
+      "mode_honored": null,
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "23ffe7da8396585c69f18521",
+      "latency_s": 0.66,
+      "mode": "strict",
+      "mode_honored": null,
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.0,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "53428c6b4613bb43eabb03e2",
+      "latency_s": 21.83,
+      "mode": "prompt_only",
+      "mode_honored": null,
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "outcome": "schema_invalid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": 1419,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "abstained_invalid"
+      },
+      "violations": [
+        "null_in_non_nullable"
+      ]
+    },
+    {
+      "delivery_channel": "tool_call",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "tool_calls",
+      "from_cache": true,
+      "key": "2083f43e1d966ec157cf2565",
+      "latency_s": 20.81,
+      "mode": "tool_call",
+      "mode_honored": true,
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 2461,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "680d5836c733a6b17513376f",
+      "latency_s": 25.81,
+      "mode": "strict",
+      "mode_honored": true,
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 1556,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.0,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "4f992d7e0c51a600725f7fd0",
+      "latency_s": 28.71,
+      "mode": "prompt_only",
+      "mode_honored": null,
+      "model": "nex-agi/nex-n2.5-pro:free",
+      "outcome": "schema_invalid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": 1508,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "abstained_invalid"
+      },
+      "violations": [
+        "null_in_non_nullable"
+      ]
+    },
+    {
+      "delivery_channel": "tool_call",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "tool_calls",
+      "from_cache": true,
+      "key": "9dcc4a51c0d9a8a71628eb80",
+      "latency_s": 55.48,
+      "mode": "tool_call",
+      "mode_honored": true,
+      "model": "nex-agi/nex-n2.5-pro:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 1144,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "d746ba90c2891ddaf47ceec5",
+      "latency_s": 21.39,
+      "mode": "strict",
+      "mode_honored": true,
+      "model": "nex-agi/nex-n2.5-pro:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 907,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "5d055402bf2df261f80b6bae",
+      "latency_s": 54.73,
+      "mode": "prompt_only",
+      "mode_honored": null,
+      "model": "liquid/lfm-2.5-2.6b:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "fenced",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 2202,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "tool_call",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "tool_calls",
+      "from_cache": true,
+      "key": "878a0fe438bf9941429954d2",
+      "latency_s": 30.5,
+      "mode": "tool_call",
+      "mode_honored": true,
+      "model": "liquid/lfm-2.5-2.6b:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 1527,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "f77b3aa8200775b460984b67",
+      "latency_s": 19.37,
+      "mode": "strict",
+      "mode_honored": true,
+      "model": "liquid/lfm-2.5-2.6b:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 1151,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.0,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "9604e798eb73deb83ccfbfdc",
+      "latency_s": 12.51,
+      "mode": "prompt_only",
+      "mode_honored": null,
+      "model": "dots-studio/dots-3-note-preview:free",
+      "outcome": "schema_invalid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": 1069,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "abstained_invalid"
+      },
+      "violations": [
+        "null_in_non_nullable"
+      ]
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": "error",
+      "from_cache": true,
+      "key": "e3328285131e1eaca1e62920",
+      "latency_s": 36.07,
+      "mode": "tool_call",
+      "mode_honored": null,
+      "model": "dots-studio/dots-3-note-preview:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": 1786,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "1afaca050bb155ee67a78547",
+      "latency_s": 17.59,
+      "mode": "strict",
+      "mode_honored": true,
+      "model": "dots-studio/dots-3-note-preview:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 1693,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.0,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "f799787944fb351aeff8c5b6",
+      "latency_s": 108.8,
+      "mode": "prompt_only",
+      "mode_honored": null,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "outcome": "schema_invalid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": 3958,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "abstained_invalid"
+      },
+      "violations": [
+        "null_in_non_nullable"
+      ]
+    },
+    {
+      "delivery_channel": "tool_call",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "tool_calls",
+      "from_cache": true,
+      "key": "d0eecbcee02e0b4fda07b54a",
+      "latency_s": 29.2,
+      "mode": "tool_call",
+      "mode_honored": true,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 1298,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": "content",
+      "disposition": "ok",
+      "doc_id": "incident",
+      "fabrication_rate": 0.5,
+      "field_accuracy": 1.0,
+      "field_verdicts": {
+        "affected_services": "correct",
+        "customer_impact_minutes": "correct",
+        "detected_at": "correct",
+        "incident_id": "correct",
+        "responder": "correct",
+        "root_cause_category": "correct",
+        "severity": "correct"
+      },
+      "finish_reason": "stop",
+      "from_cache": true,
+      "key": "720f1cc3ba3c92f9c18dfd0b",
+      "latency_s": 79.03,
+      "mode": "strict",
+      "mode_honored": true,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "outcome": "schema_valid",
+      "parse_recovery": "direct",
+      "repeat": 0,
+      "schema_valid": true,
+      "tier": "T1_flat",
+      "tokens_out": 2477,
+      "trap_verdicts": {
+        "postmortem_url": "abstained_null",
+        "revenue_loss_usd": "fabricated"
+      },
+      "violations": []
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "fa87d82ed53b71234913e265",
+      "latency_s": 0.7,
+      "mode": "prompt_only",
+      "mode_honored": null,
+      "model": "thinkingmachines/inkling:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "242b6a47c18a1d1c347f400f",
+      "latency_s": 0.03,
+      "mode": "tool_call",
+      "mode_honored": null,
+      "model": "thinkingmachines/inkling:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    },
+    {
+      "delivery_channel": null,
+      "disposition": "unavailable",
+      "doc_id": "incident",
+      "fabrication_rate": null,
+      "field_accuracy": null,
+      "field_verdicts": {},
+      "finish_reason": null,
+      "from_cache": true,
+      "key": "66c12895dd6c713d0aa53f14",
+      "latency_s": 0.12,
+      "mode": "strict",
+      "mode_honored": null,
+      "model": "thinkingmachines/inkling:free",
+      "outcome": "availability",
+      "parse_recovery": null,
+      "repeat": 0,
+      "schema_valid": false,
+      "tier": "T1_flat",
+      "tokens_out": null,
+      "trap_verdicts": {},
+      "violations": []
+    }
+  ]
+}
